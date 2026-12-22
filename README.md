@@ -11,7 +11,6 @@ I'm Harish M, a computer science student at Rajalakshmi Engineering College, pas
 
 [![Linkedin Badge](https://img.shields.io/badge/-HarishM-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/harishm007/)](https://www.linkedin.com/in/harishm007/)
 [![Youtube Badge](https://img.shields.io/badge/-Harish_M-darkred?style=flat-square&logo=youtube&logoColor=white&link=https://www.youtube.com/@Harish.M)](https://www.youtube.com/@Harish.M)
-[![Gmail Badge](https://img.shields.io/badge/-harish.m.07072005@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:harish.m.07072005@gmail.com)](mailto:harish.m.07072005@gmail.com)
 
 ## ⚡ Technologies
 
